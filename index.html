@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YOUJAD_LB — Peak Pack Nitrile Examination Gloves</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&family=Tajawal:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#173A30;
+    --forest-dark:#0D231C;
+    --forest-soft:#E7EEE9;
+    --gold:#C79A3D;
+    --gold-soft:#F1E3C0;
+    --cream:#F8F4EA;
+    --paper:#FFFFFF;
+    --ink:#1B211D;
+    --ink-soft:#5B6660;
+    --line:rgba(23,58,48,0.14);
+    --blue-glove:#2C5FA0;
+    --blue-glove-soft:#DCE7F5;
+    --black-glove:#1C1D1F;
+    --black-glove-soft:#E7E7E8;
+    --radius:18px;
+    --shadow-lift: 0 30px 60px -30px rgba(13,35,28,0.35);
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Manrope', sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces', serif;
+    font-optical-sizing:auto;
+    color:var(--forest-dark);
+    margin:0;
+    letter-spacing:-0.01em;
+  }
+  .ar{
+    font-family:'Tajawal', sans-serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+  }
+  p{color:var(--ink-soft); line-height:1.65; margin:0;}
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  section{position:relative;}
+
+  /* grip texture — signature pattern echoing the pebbled nitrile surface */
+  .grip{
+    background-image: radial-gradient(circle at 1px 1px, rgba(23,58,48,0.16) 1px, transparent 0);
+    background-size: 14px 14px;
+  }
+  .grip-gold{
+    background-image: radial-gradient(circle at 1px 1px, rgba(199,154,61,0.35) 1px, transparent 0);
+    background-size: 14px 14px;
+  }
+
+  .wrap{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 32px;
+  }
+
+  /* -------- Header -------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(248,244,234,0.86);
+    backdrop-filter: blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 32px;
+    max-width:1180px; margin:0 auto;
+  }
+  .brand{ display:flex; align-items:center; gap:10px; }
+  .brand svg{ width:34px; height:34px; flex-shrink:0; }
+  .brand-name{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:19px;
+    color:var(--forest-dark);
+    letter-spacing:0.01em;
+  }
+  .brand-tag{
+    font-size:10.5px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    display:block;
+    margin-top:1px;
+  }
+  .nav-links{ display:flex; align-items:center; gap:34px; }
+  .nav-links a{
+    font-size:14.5px; font-weight:600; color:var(--forest-dark);
+    padding:6px 0; position:relative;
+  }
+  .nav-links a::after{
+    content:''; position:absolute; left:0; right:0; bottom:0; height:2px;
+    background:var(--gold); transform:scaleX(0); transform-origin:right;
+    transition:transform .25s ease;
+  }
+  .nav-links a:hover::after{ transform:scaleX(1); transform-origin:left; }
+  .btn{
+    display:inline-flex; align-items:center; gap:9px;
+    padding:12px 22px; border-radius:999px;
+    font-weight:700; font-size:14.5px;
+    cursor:pointer; border:none;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{
+    background:var(--forest-dark); color:var(--cream);
+    box-shadow: 0 10px 24px -10px rgba(13,35,28,0.55);
+  }
+  .btn-primary:hover{ transform:translateY(-2px); box-shadow:0 16px 30px -12px rgba(13,35,28,0.6); }
+  .btn-whatsapp{
+    background:#25B85A; color:#fff;
+    box-shadow: 0 10px 24px -10px rgba(37,184,90,0.55);
+  }
+  .btn-whatsapp:hover{ transform:translateY(-2px); box-shadow:0 16px 30px -12px rgba(37,184,90,0.6);}
+  .btn-ghost{
+    background:transparent; color:var(--forest-dark);
+    border:1.5px solid var(--line);
+  }
+  .btn-ghost:hover{ border-color:var(--forest-dark); }
+  .btn svg{ width:17px; height:17px; }
+  .nav-cta{ display:flex; align-items:center; gap:14px; }
+  .menu-toggle{ display:none; background:none; border:none; cursor:pointer; padding:6px; }
+  .menu-toggle span{ display:block; width:24px; height:2px; background:var(--forest-dark); margin:5px 0; }
+
+  /* -------- Hero -------- */
+  .hero{
+    padding:76px 0 60px;
+    background:
+      radial-gradient(1100px 480px at 78% -10%, var(--gold-soft) 0%, transparent 60%),
+      var(--cream);
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns: 1.05fr 0.95fr; gap:56px; align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:12px; font-weight:800; letter-spacing:0.16em; text-transform:uppercase;
+    color:var(--forest);
+    background:var(--forest-soft);
+    padding:7px 14px 7px 10px; border-radius:999px;
+    margin-bottom:22px;
+  }
+  .eyebrow .dot{ width:7px; height:7px; border-radius:50%; background:var(--gold); }
+  .hero h1{
+    font-size:clamp(36px, 4.4vw, 56px);
+    font-weight:600;
+    line-height:1.06;
+  }
+  .hero-ar{
+    font-size:clamp(22px, 2.6vw, 30px);
+    font-weight:900;
+    color:var(--gold);
+    margin-top:18px;
+    line-height:1.5;
+  }
+  .hero p.lede{
+    margin-top:22px;
+    font-size:17px;
+    max-width:480px;
+  }
+  .hero-actions{ display:flex; gap:14px; margin-top:34px; flex-wrap:wrap; }
+  .hero-stats{
+    display:flex; gap:34px; margin-top:46px; padding-top:28px; border-top:1px solid var(--line);
+  }
+  .stat b{
+    display:block; font-family:'Fraunces',serif; font-size:26px; color:var(--forest-dark); font-weight:600;
+  }
+  .stat span{ font-size:12.5px; color:var(--ink-soft); }
+
+  /* Hero visual: stacked box art */
+  .hero-visual{ position:relative; height:460px; }
+  .box-scene{
+    position:absolute; inset:0;
+    display:flex; align-items:flex-end; justify-content:center; gap:26px;
+  }
+  .box-art{ position:relative; width:190px; }
+  .box-art.blue{ transform:translateY(-8px); }
+  .carton{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:8px 8px 4px 4px;
+    box-shadow:var(--shadow-lift);
+    padding:16px 14px 18px;
+    position:relative;
+  }
+  .carton .brandmark{
+    display:flex; align-items:center; gap:6px; margin-bottom:10px;
+  }
+  .carton .brandmark svg{ width:16px; height:16px; }
+  .carton .brandmark span{ font-size:10px; font-weight:800; letter-spacing:0.1em; color:var(--forest); }
+  .carton .pname{ font-family:'Fraunces',serif; font-weight:600; font-size:14.5px; color:var(--forest-dark); line-height:1.25; }
+  .carton .pname em{ font-style:normal; display:block; font-size:12px; color:var(--ink-soft); margin-top:2px; font-family:'Manrope',sans-serif; font-weight:600;}
+  .carton .stripe{
+    height:34px; border-radius:6px; margin-top:14px;
+    display:flex; align-items:center; justify-content:space-between; padding:0 10px;
+  }
+  .carton.black .stripe{ background:var(--black-glove); }
+  .carton.blue .stripe{ background:var(--blue-glove); }
+  .carton .stripe span{ color:#fff; font-size:10px; font-weight:700; letter-spacing:0.04em; }
+  .carton .sizes{ font-size:9.5px; color:var(--ink-soft); margin-top:10px; letter-spacing:0.05em; font-weight:700; }
+  .box-badge{
+    position:absolute; top:-14px; right:-14px;
+    background:var(--forest-dark); color:var(--cream);
+    font-size:11px; font-weight:800; letter-spacing:0.04em;
+    width:40px; height:40px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 8px 16px -6px rgba(13,35,28,0.5);
+  }
+  .case-box{
+    margin-top:-2px;
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-top:none;
+    border-radius:0 0 10px 10px;
+    padding:20px 16px 22px;
+    box-shadow:var(--shadow-lift);
+  }
+  .case-box .flaps{ height:14px; }
+  .case-box .brandmark{ display:flex; align-items:center; gap:6px; margin-bottom:8px; }
+  .case-box .brandmark svg{ width:14px; height:14px; }
+  .case-box .brandmark span{ font-size:9px; font-weight:800; letter-spacing:0.09em; color:var(--forest); }
+  .case-box .pname{ font-size:11.5px; font-weight:700; color:var(--forest-dark); line-height:1.3; }
+  .case-box .pname.blue-text{ color:var(--blue-glove); }
+  .floaty{ animation: floaty 6s ease-in-out infinite; }
+  .floaty.delay{ animation-delay: -3s; }
+  @keyframes floaty{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-10px);} }
+
+  /* -------- Marquee trust strip -------- */
+  .trust-strip{
+    background:var(--forest-dark);
+    padding:16px 0;
+    overflow:hidden;
+  }
+  .marquee{ display:flex; width:max-content; animation: scroll 26s linear infinite; }
+  .marquee-track{ display:flex; align-items:center; gap:46px; padding-right:46px; }
+  .marquee-track span{
+    color:var(--cream); opacity:0.8; font-size:13px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase;
+    white-space:nowrap;
+  }
+  .marquee-track span::before{ content:'✦'; color:var(--gold); margin-right:12px; opacity:1; }
+  @keyframes scroll{ from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
+
+  /* -------- Section heading pattern -------- */
+  .section-head{ max-width:640px; margin-bottom:50px; }
+  .section-head .kicker{
+    font-size:12px; font-weight:800; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold);
+    margin-bottom:12px; display:block;
+  }
+  .section-head h2{ font-size:clamp(28px,3vw,38px); font-weight:600; line-height:1.15; }
+  .section-head p{ margin-top:14px; font-size:16px; }
+
+  /* -------- Products -------- */
+  .products{ padding:100px 0 90px; }
+  .product-grid{
+    display:grid; grid-template-columns:1fr 1fr; gap:28px;
+  }
+  .product-card{
+    background:var(--paper);
+    border-radius:var(--radius);
+    border:1px solid var(--line);
+    overflow:hidden;
+    box-shadow: 0 20px 44px -30px rgba(13,35,28,0.35);
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+  .product-card:hover{ transform:translateY(-6px); box-shadow:0 30px 60px -30px rgba(13,35,28,0.45); }
+  .product-media{
+    height:230px;
+    display:flex; align-items:center; justify-content:center;
+    position:relative;
+  }
+  .product-card.black .product-media{ background: linear-gradient(160deg,#20221f 0%, #14161a 100%); }
+  .product-card.blue .product-media{ background: linear-gradient(160deg,#2f5f9f 0%, #1c3f70 100%); }
+  .glove-icon{ width:108px; height:108px; opacity:0.95; }
+  .product-media .qty-tag{
+    position:absolute; top:16px; left:16px;
+    background:rgba(255,255,255,0.14); color:#fff;
+    font-size:11px; font-weight:800; letter-spacing:0.06em;
+    padding:6px 12px; border-radius:999px; backdrop-filter: blur(4px);
+  }
+  .product-media .case-tag{
+    position:absolute; bottom:16px; right:16px;
+    background:var(--gold); color:var(--forest-dark);
+    font-size:12px; font-weight:800;
+    padding:7px 13px; border-radius:999px;
+  }
+  .product-body{ padding:28px 28px 30px; }
+  .product-body h3{ font-size:23px; font-weight:600; }
+  .product-body .sub{ font-size:13.5px; color:var(--ink-soft); margin-top:4px; font-weight:600;}
+  .spec-list{ list-style:none; margin:20px 0 0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:10px 16px; }
+  .spec-list li{ font-size:13px; color:var(--ink-soft); display:flex; justify-content:space-between; border-bottom:1px dashed var(--line); padding-bottom:8px; }
+  .spec-list li b{ color:var(--ink); font-weight:700; }
+  .product-body .order-row{ display:flex; align-items:center; justify-content:space-between; margin-top:24px; gap:12px; }
+  .order-row .note{ font-size:12.5px; color:var(--ink-soft); }
+  .swatch-row{ display:flex; gap:6px; margin-top:14px; }
+  .swatch{ width:22px; height:22px; border-radius:50%; border:2px solid var(--paper); box-shadow:0 0 0 1px var(--line); }
+
+  /* -------- Signature toggle section -------- */
+  .fit{
+    padding:100px 0;
+    background:var(--forest-dark);
+    color:var(--cream);
+    position:relative;
+  }
+  .fit::before{
+    content:''; position:absolute; inset:0;
+    background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.06) 1px, transparent 0);
+    background-size:16px 16px;
+    pointer-events:none;
+  }
+  .fit .wrap{ position:relative; z-index:1; }
+  .fit-grid{ display:grid; grid-template-columns:0.9fr 1.1fr; gap:60px; align-items:center; }
+  .fit .kicker{ color:var(--gold); }
+  .fit h2{ color:var(--cream); }
+  .fit p.lede{ color:rgba(248,244,234,0.72); margin-top:16px; font-size:16px; max-width:440px; }
+  .toggle-group{ display:flex; gap:10px; margin-top:34px; }
+  .toggle-btn{
+    padding:12px 24px; border-radius:999px; border:1.5px solid rgba(248,244,234,0.25);
+    background:transparent; color:var(--cream); font-weight:700; font-size:14px; cursor:pointer;
+    display:flex; align-items:center; gap:10px;
+    transition: all .25s ease;
+  }
+  .toggle-btn .dotc{ width:12px; height:12px; border-radius:50%; }
+  .toggle-btn[data-color="black"] .dotc{ background:#3a3d40; }
+  .toggle-btn[data-color="blue"] .dotc{ background:#4d84d6; }
+  .toggle-btn.active{ background:var(--cream); color:var(--forest-dark); border-color:var(--cream); }
+
+  .fit-display{
+    position:relative; height:420px; border-radius:24px; overflow:hidden;
+    background:linear-gradient(160deg, rgba(248,244,234,0.06), rgba(248,244,234,0.02));
+    border:1px solid rgba(248,244,234,0.14);
+    display:flex; align-items:center; justify-content:center;
+    transition: background .5s ease;
+  }
+  .fit-display .big-glove{ width:220px; height:220px; transition: filter .4s ease, transform .4s ease; }
+  .fit-display .fit-copy{
+    position:absolute; bottom:26px; left:26px; right:26px;
+    display:flex; justify-content:space-between; align-items:flex-end;
+  }
+  .fit-display .fit-copy .name{ font-family:'Fraunces',serif; font-size:20px; font-weight:600; color:#fff; }
+  .fit-display .fit-copy .weight{
+    font-size:12px; font-weight:800; letter-spacing:0.06em; color:rgba(255,255,255,0.7);
+    background:rgba(255,255,255,0.1); padding:6px 12px; border-radius:999px;
+  }
+  .fit-display[data-active="black"]{ background: radial-gradient(circle at 70% 30%, rgba(60,63,66,0.5), transparent 60%); }
+  .fit-display[data-active="blue"]{ background: radial-gradient(circle at 70% 30%, rgba(45,95,160,0.5), transparent 60%); }
+
+  /* -------- Certifications -------- */
+  .certs{ padding:100px 0; }
+  .cert-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:18px;
+  }
+  .cert-card{
+    background:var(--paper); border:1px solid var(--line); border-radius:16px;
+    padding:22px 18px; text-align:left;
+    transition: transform .25s ease, border-color .25s ease;
+  }
+  .cert-card:hover{ transform:translateY(-4px); border-color:var(--gold); }
+  .cert-card .icon-wrap{
+    width:44px; height:44px; border-radius:12px; background:var(--forest-soft);
+    display:flex; align-items:center; justify-content:center; margin-bottom:14px;
+  }
+  .cert-card .icon-wrap svg{ width:22px; height:22px; color:var(--forest); }
+  .cert-card b{ display:block; font-size:14.5px; color:var(--forest-dark); font-weight:700; }
+  .cert-card span{ font-size:12.5px; color:var(--ink-soft); }
+
+  /* -------- Delivery / bulk -------- */
+  .bulk{ padding:0 0 100px; }
+  .bulk-panel{
+    background:linear-gradient(120deg, var(--forest) 0%, var(--forest-dark) 100%);
+    border-radius:28px; padding:56px 56px; color:var(--cream);
+    display:grid; grid-template-columns:1.1fr 0.9fr; gap:40px; align-items:center;
+    position:relative; overflow:hidden;
+  }
+  .bulk-panel::after{
+    content:''; position:absolute; right:-80px; top:-80px; width:280px; height:280px;
+    background:radial-gradient(circle, rgba(199,154,61,0.35), transparent 70%);
+  }
+  .bulk-panel h2{ color:var(--cream); font-size:clamp(26px,2.6vw,32px); font-weight:600; }
+  .bulk-panel p{ color:rgba(248,244,234,0.75); margin-top:14px; font-size:15.5px; max-width:440px; }
+  .bulk-list{ list-style:none; margin:26px 0 0; padding:0; display:flex; flex-direction:column; gap:12px; }
+  .bulk-list li{ display:flex; align-items:center; gap:12px; font-size:14.5px; color:var(--cream); font-weight:600; }
+  .bulk-list li svg{ width:18px; height:18px; color:var(--gold); flex-shrink:0; }
+  .bulk-card{
+    background:rgba(248,244,234,0.08); border:1px solid rgba(248,244,234,0.18);
+    border-radius:20px; padding:30px; backdrop-filter:blur(6px);
+  }
+  .bulk-card .price-line{ display:flex; align-items:baseline; gap:8px; }
+  .bulk-card .price-line b{ font-family:'Fraunces',serif; font-size:40px; font-weight:600; }
+  .bulk-card .price-line span{ font-size:13px; color:rgba(248,244,234,0.7); }
+  .bulk-card .divider{ height:1px; background:rgba(248,244,234,0.18); margin:22px 0; }
+  .bulk-card .ar{ color:var(--gold); font-size:15px; font-weight:700; }
+  .bulk-card .sub-ar{ color:rgba(248,244,234,0.6); font-size:12.5px; margin-top:6px; }
+
+  /* -------- Order / contact -------- */
+  .order{ padding:0 0 110px; }
+  .order-panel{
+    background:var(--paper); border:1px solid var(--line); border-radius:28px;
+    padding:60px; text-align:center;
+    box-shadow: 0 30px 70px -40px rgba(13,35,28,0.3);
+  }
+  .order-panel .kicker{ display:block; text-align:center; }
+  .order-panel h2{ font-size:clamp(28px,3.4vw,42px); }
+  .order-panel p.lede{ margin:16px auto 0; max-width:480px; text-align:center; font-size:16px;}
+  .order-actions{ display:flex; justify-content:center; gap:16px; margin-top:32px; flex-wrap:wrap; }
+  .phone-line{
+    margin-top:34px; font-family:'Fraunces',serif; font-size:36px; font-weight:600; color:var(--forest-dark);
+    letter-spacing:0.02em;
+  }
+  .phone-line span{ color:var(--gold); }
+  .order-meta{ display:flex; justify-content:center; gap:28px; margin-top:22px; flex-wrap:wrap; }
+  .order-meta div{ font-size:13px; color:var(--ink-soft); display:flex; align-items:center; gap:7px; }
+  .order-meta svg{ width:16px; height:16px; color:var(--forest); }
+
+  /* -------- Footer -------- */
+  footer{ background:var(--forest-dark); color:rgba(248,244,234,0.65); padding:50px 0 30px; }
+  .foot-grid{ display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:30px; padding-bottom:30px; border-bottom:1px solid rgba(248,244,234,0.12); }
+  .foot-brand{ display:flex; align-items:center; gap:10px; }
+  .foot-brand span{ font-family:'Fraunces',serif; color:var(--cream); font-size:18px; font-weight:600; }
+  .foot-links{ display:flex; gap:30px; flex-wrap:wrap; }
+  .foot-links a{ font-size:13.5px; font-weight:600; color:rgba(248,244,234,0.75); }
+  .foot-links a:hover{ color:var(--gold); }
+  .foot-bottom{ display:flex; justify-content:space-between; padding-top:22px; font-size:12.5px; flex-wrap:wrap; gap:10px; }
+
+  /* -------- Responsive -------- */
+  @media (max-width:980px){
+    .hero-grid{ grid-template-columns:1fr; }
+    .hero-visual{ height:380px; margin-top:20px;}
+    .product-grid{ grid-template-columns:1fr; }
+    .fit-grid{ grid-template-columns:1fr; }
+    .fit-display{ height:340px; }
+    .cert-grid{ grid-template-columns:repeat(2,1fr); }
+    .bulk-panel{ grid-template-columns:1fr; padding:40px 28px; }
+    .nav-links{ display:none; }
+    .menu-toggle{ display:block; }
+    .order-panel{ padding:44px 26px; }
+  }
+  @media (max-width:600px){
+    .wrap{ padding:0 20px; }
+    .hero{ padding:52px 0 40px; }
+    .hero-actions{ flex-direction:column; align-items:stretch; }
+    .hero-actions .btn{ justify-content:center; }
+    .hero-stats{ gap:20px; flex-wrap:wrap; }
+    .box-scene{ gap:14px; }
+    .box-art{ width:150px; }
+    .products, .certs, .fit{ padding:64px 0; }
+    .cert-grid{ grid-template-columns:1fr 1fr; }
+    .phone-line{ font-size:27px; }
+    .bulk-panel, .order-panel{ border-radius:20px; }
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{ animation:none !important; transition:none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <nav class="nav">
+    <div class="brand">
+      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M24 4L42 20H36V40H12V20H6L24 4Z" stroke="#173A30" stroke-width="2.4" stroke-linejoin="round"/>
+        <path d="M24 12C20 16 18 20 22 26C26 20 24 16 24 12Z" fill="#C79A3D"/>
+      </svg>
+      <div>
+        <span class="brand-name">YOUJAD_LB</span>
+        <span class="brand-tag">Home Essentials · More</span>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#products">Products</a>
+      <a href="#quality">Quality</a>
+      <a href="#bulk">Bulk &amp; Delivery</a>
+      <a href="#order">Order</a>
+    </div>
+    <div class="nav-cta">
+      <a class="btn btn-whatsapp" href="https://wa.me/96176010518" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.39 1.26 4.81L2 22l5.42-1.42a9.87 9.87 0 0 0 4.62 1.17h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.4 1.31-1.93 1.38-.5.07-1.1.1-1.78-.11-.41-.13-.94-.3-1.62-.6-2.85-1.23-4.71-4.1-4.85-4.29-.14-.19-1.16-1.54-1.16-2.94 0-1.4.73-2.09.99-2.37.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.97.88 2.11.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.29-.13.57.17.28.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.33 1.44.28.14.44.12.6-.07.17-.19.71-.83.9-1.11.19-.28.38-.24.64-.14.26.1 1.65.78 1.94.92.28.14.47.21.54.33.07.12.07.68-.17 1.36Z"/></svg>
+        Order on WhatsApp
+      </a>
+    </div>
+    <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>PEAK PACK · NITRILE EXAMINATION GLOVES</span>
+      <h1>Protection that proves itself&nbsp;the&nbsp;moment you put it on.</h1>
+      <p class="hero-ar ar">النوعية بتبين من أول استخدام</p>
+      <p class="lede">YOUJAD_LB sources Peak Pack powder-free nitrile gloves for homes, clinics, salons and kitchens across Lebanon — medical grade, food grade, and comfortable enough for all-day wear.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#products">
+          Browse the two colors
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#quality">See certifications</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>100</b><span>gloves / box</span></div>
+        <div class="stat"><b>10</b><span>boxes / carton</span></div>
+        <div class="stat"><b>4.2g</b><span>per glove</span></div>
+        <div class="stat"><b>$4</b><span>delivery, all Lebanon</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="box-scene">
+        <div class="box-art black floaty">
+          <div class="box-badge">x10</div>
+          <div class="carton black">
+            <div class="brandmark">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 14 12 5l8 9" stroke="#173A30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>PEAK PACK</span>
+            </div>
+            <div class="pname">Nitrile Disposable<em>Examination Gloves</em></div>
+            <div class="stripe"><span>POWDER-FREE</span></div>
+            <div class="sizes">S · M · L · XL</div>
+          </div>
+          <div class="case-box">
+            <div class="brandmark">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 14 12 5l8 9" stroke="#173A30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>PEAK PACK</span>
+            </div>
+            <div class="pname">Examination Gloves — Black</div>
+          </div>
+        </div>
+
+        <div class="box-art blue floaty delay">
+          <div class="box-badge">x10</div>
+          <div class="carton blue">
+            <div class="brandmark">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 14 12 5l8 9" stroke="#173A30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>PEAK PACK</span>
+            </div>
+            <div class="pname">Nitrile Disposable<em>Examination Gloves</em></div>
+            <div class="stripe"><span>POWDER-FREE</span></div>
+            <div class="sizes">S · M · L · XL</div>
+          </div>
+          <div class="case-box">
+            <div class="brandmark">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 14 12 5l8 9" stroke="#173A30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>PEAK PACK</span>
+            </div>
+            <div class="pname blue-text">Examination Gloves — Blue</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST MARQUEE ============ -->
+<div class="trust-strip">
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>CE Marked</span><span>ISO Certified</span><span>FDA 21 CFR Tested</span><span>Allergy Tested</span><span>Food Grade</span><span>Medical Grade</span><span>Powder-Free</span>
+    </div>
+    <div class="marquee-track" aria-hidden="true">
+      <span>CE Marked</span><span>ISO Certified</span><span>FDA 21 CFR Tested</span><span>Allergy Tested</span><span>Food Grade</span><span>Medical Grade</span><span>Powder-Free</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ PRODUCTS ============ -->
+<section class="products" id="products">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">The Range</span>
+      <h2>Two colors. One standard.</h2>
+      <p>Both gloves come off the same Peak Pack production line — the only difference is the shade you'd rather see on your hands. Sold by the box, or the full case of ten.</p>
+    </div>
+
+    <div class="product-grid">
+      <!-- Black -->
+      <div class="product-card black">
+        <div class="product-media">
+          <span class="qty-tag">100 PCS / BOX</span>
+          <svg class="glove-icon" viewBox="0 0 100 100" fill="none">
+            <path d="M32 46V20a6 6 0 0 1 12 0v18M44 44V16a6 6 0 0 1 12 0v26M56 42V18a6 6 0 0 1 12 0v26M68 44V26a6 6 0 0 1 12 0v22c0 14-9 26-24 26H46c-11 0-18-7-18-18v-8c0-5 4-9 9-9h1" stroke="#F8F4EA" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="case-tag">x10 / carton</span>
+        </div>
+        <div class="product-body">
+          <h3>Examination Gloves — Black</h3>
+          <div class="sub">Nitrile · Powder-Free · Peak Pack</div>
+          <ul class="spec-list">
+            <li>Sizes <b>S / M / L / XL</b></li>
+            <li>Packing <b>100 pcs / box</b></li>
+            <li>Carton <b>10 boxes</b></li>
+            <li>Net weight <b>4.2 kg / ctn</b></li>
+          </ul>
+          <div class="order-row">
+            <div class="swatch-row"><span class="swatch" style="background:#1C1D1F"></span></div>
+            <a class="btn btn-primary" href="https://wa.me/96176010518?text=Hi%2C%20I%27d%20like%20to%20order%20the%20Black%20Nitrile%20Gloves" target="_blank" rel="noopener">Order Black</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blue -->
+      <div class="product-card blue">
+        <div class="product-media">
+          <span class="qty-tag">100 PCS / BOX</span>
+          <svg class="glove-icon" viewBox="0 0 100 100" fill="none">
+            <path d="M32 46V20a6 6 0 0 1 12 0v18M44 44V16a6 6 0 0 1 12 0v26M56 42V18a6 6 0 0 1 12 0v26M68 44V26a6 6 0 0 1 12 0v22c0 14-9 26-24 26H46c-11 0-18-7-18-18v-8c0-5 4-9 9-9h1" stroke="#F8F4EA" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="case-tag">x10 / carton</span>
+        </div>
+        <div class="product-body">
+          <h3>Examination Gloves — Blue</h3>
+          <div class="sub">Nitrile · Powder-Free · Peak Pack</div>
+          <ul class="spec-list">
+            <li>Sizes <b>S / M / L / XL</b></li>
+            <li>Packing <b>100 pcs / box</b></li>
+            <li>Carton <b>10 boxes</b></li>
+            <li>Net weight <b>4.2 kg / ctn</b></li>
+          </ul>
+          <div class="order-row">
+            <div class="swatch-row"><span class="swatch" style="background:#2C5FA0"></span></div>
+            <a class="btn btn-primary" href="https://wa.me/96176010518?text=Hi%2C%20I%27d%20like%20to%20order%20the%20Blue%20Nitrile%20Gloves" target="_blank" rel="noopener">Order Blue</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SIGNATURE FIT TOGGLE ============ -->
+<section class="fit">
+  <div class="wrap fit-grid">
+    <div>
+      <span class="eyebrow" style="background:rgba(199,154,61,0.14); color:var(--gold);"><span class="dot"></span>Same fit, your color</span>
+      <h2>Built for hands that don't stop moving.</h2>
+      <p class="lede">4.2 grams of nitrile per glove — thin enough for feel, tough enough for a full shift. Textured fingertips hold their grip whether you're prepping food, cleaning, or working a chairside procedure.</p>
+      <div class="toggle-group">
+        <button class="toggle-btn active" data-color="black"><span class="dotc"></span>Black</button>
+        <button class="toggle-btn" data-color="blue"><span class="dotc"></span>Blue</button>
+      </div>
+    </div>
+    <div class="fit-display" data-active="black" id="fitDisplay">
+      <svg class="big-glove" id="bigGlove" viewBox="0 0 100 100" fill="none">
+        <path d="M32 46V20a6 6 0 0 1 12 0v18M44 44V16a6 6 0 0 1 12 0v26M56 42V18a6 6 0 0 1 12 0v26M68 44V26a6 6 0 0 1 12 0v22c0 14-9 26-24 26H46c-11 0-18-7-18-18v-8c0-5 4-9 9-9h1" stroke="#3a3d40" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="fit-copy">
+        <span class="name" id="fitName">Nitrile — Black</span>
+        <span class="weight">4.2g / glove</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section class="certs" id="quality">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Quality On Paper, Too</span>
+      <h2>Certified where it counts.</h2>
+      <p>Every batch of Peak Pack gloves YOUJAD_LB carries is tested and marked before it reaches you — not just claimed on the box.</p>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 3 6v6c0 5 4 9 9 10 5-1 9-5 9-10V6l-9-4Z"/><path d="m9 12 2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <b>CE Marked</b><span>European conformity</span>
+      </div>
+      <div class="cert-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg></div>
+        <b>ISO Certified</b><span>Manufacturing standard</span>
+      </div>
+      <div class="cert-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12a8 8 0 1 1 16 0 8 8 0 0 1-16 0Z"/><path d="M9 12h6M12 9v6" stroke-linecap="round"/></svg></div>
+        <b>FDA 21 CFR</b><span>Tested to spec</span>
+      </div>
+      <div class="cert-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 4a4 4 0 0 0-6 4 4 4 0 0 0-6-4c-2 2-2 5 0 7l6 7 6-7c2-2 2-5 0-7Z"/></svg></div>
+        <b>Allergy Tested</b><span>Skin-safe formulation</span>
+      </div>
+      <div class="cert-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3v7a3 3 0 0 0 3 3v8M12 3v9M16 3v7c1.5 0 3-1 3-3V3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <b>Food Grade</b><span>Safe for kitchen use</span>
+      </div>
+      <div class="cert-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8.5 8 9 4.5-.5 8-4 8-9V6l-8-3Z"/></svg></div>
+        <b>Medical Grade</b><span>Clinic-ready protection</span>
+      </div>
+      <div class="cert-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v4M6 7l12 0M6 7l-3 7a3 3 0 0 0 6 0l-3-7Zm12 0-3 7a3 3 0 0 0 6 0l-3-7ZM9 21h6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <b>4.2g / Glove</b><span>Consistent, weighed batches</span>
+      </div>
+      <div class="cert-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13a7 7 0 0 1 14 0c0 4-3 7-7 9-4-2-7-5-7-9Z"/><path d="M9 12h6M12 9v6" stroke-linecap="round"/></svg></div>
+        <b>Powder-Free</b><span>Low irritation, easy on/off</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BULK / DELIVERY ============ -->
+<section class="bulk" id="bulk">
+  <div class="wrap">
+    <div class="bulk-panel">
+      <div>
+        <h2>Stocking up? So does everyone we sell to.</h2>
+        <p>Clinics, salons and restaurants across Lebanon order by the carton, not the box. Tell us the quantity and color mix on WhatsApp — we'll quote it and get it moving.</p>
+        <ul class="bulk-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/></svg> 10 boxes / carton, 100 gloves per box</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/></svg> Mix Black and Blue in the same order</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/></svg> Flat delivery fee, anywhere in Lebanon</li>
+        </ul>
+      </div>
+      <div class="bulk-card">
+        <div class="price-line"><b>$4</b><span>flat delivery — all of Lebanon</span></div>
+        <div class="divider"></div>
+        <p class="ar">أسعار خاصة للكميات</p>
+        <p class="sub-ar">Special pricing on bulk quantities — ask us on WhatsApp for a carton quote.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ORDER ============ -->
+<section class="order" id="order">
+  <div class="wrap">
+    <div class="order-panel">
+      <span class="kicker" style="color:var(--gold)">Ready When You Are</span>
+      <h2>Order in one message.</h2>
+      <p class="lede">Tell us black or blue, the quantity, and your area — we'll confirm price and delivery time right there on WhatsApp.</p>
+      <div class="order-actions">
+        <a class="btn btn-whatsapp" href="https://wa.me/96176010518" target="_blank" rel="noopener" style="padding:15px 30px; font-size:15.5px;">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.39 1.26 4.81L2 22l5.42-1.42a9.87 9.87 0 0 0 4.62 1.17h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.4 1.31-1.93 1.38-.5.07-1.1.1-1.78-.11-.41-.13-.94-.3-1.62-.6-2.85-1.23-4.71-4.1-4.85-4.29-.14-.19-1.16-1.54-1.16-2.94 0-1.4.73-2.09.99-2.37.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.97.88 2.11.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.29-.13.57.17.28.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.33 1.44.28.14.44.12.6-.07.17-.19.71-.83.9-1.11.19-.28.38-.24.64-.14.26.1 1.65.78 1.94.92.28.14.47.21.54.33.07.12.07.68-.17 1.36Z"/></svg>
+          اطلب الآن عبر واتساب
+        </a>
+      </div>
+      <div class="phone-line">76 010 <span>518</span></div>
+      <div class="order-meta">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" stroke-linecap="round"/></svg> $4 delivery, all Lebanon</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Bulk pricing available</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> Fast WhatsApp response</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <svg viewBox="0 0 48 48" fill="none" width="30" height="30">
+          <path d="M24 4L42 20H36V40H12V20H6L24 4Z" stroke="#F8F4EA" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M24 12C20 16 18 20 22 26C26 20 24 16 24 12Z" fill="#C79A3D"/>
+        </svg>
+        <span>YOUJAD_LB — Home Essentials · More</span>
+      </div>
+      <div class="foot-links">
+        <a href="#products">Products</a>
+        <a href="#quality">Quality</a>
+        <a href="#bulk">Bulk &amp; Delivery</a>
+        <a href="#order">Order</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 YOUJAD_LB. Peak Pack is a trademark of its respective owner.</span>
+      <span>Beirut, Lebanon · 76 010 518</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // mobile menu (simple show/hide fallback via alert-free toggle)
+  const menuToggle = document.querySelector('.menu-toggle');
+  const navLinks = document.querySelector('.nav-links');
+  menuToggle?.addEventListener('click', () => {
+    const open = navLinks.style.display === 'flex';
+    navLinks.style.display = open ? 'none' : 'flex';
+    navLinks.style.flexDirection = 'column';
+    navLinks.style.position = 'absolute';
+    navLinks.style.top = '68px';
+    navLinks.style.left = '0';
+    navLinks.style.right = '0';
+    navLinks.style.background = '#F8F4EA';
+    navLinks.style.padding = '20px 32px';
+    navLinks.style.borderBottom = '1px solid rgba(23,58,48,0.14)';
+    navLinks.style.gap = '18px';
+  });
+
+  // signature fit toggle
+  const toggleBtns = document.querySelectorAll('.toggle-btn');
+  const fitDisplay = document.getElementById('fitDisplay');
+  const bigGlove = document.getElementById('bigGlove');
+  const fitName = document.getElementById('fitName');
+  const colors = {
+    black: { stroke: '#c9cdd0', name: 'Nitrile — Black' },
+    blue:  { stroke: '#bcd3ee', name: 'Nitrile — Blue' }
+  };
+  toggleBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      toggleBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const c = btn.dataset.color;
+      fitDisplay.setAttribute('data-active', c);
+      bigGlove.querySelector('path').setAttribute('stroke', colors[c].stroke);
+      fitName.textContent = colors[c].name;
+    });
+  });
+</script>
+
+</body>
+</html>
